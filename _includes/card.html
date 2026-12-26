@@ -9,7 +9,7 @@ Card for a story or project. Usage: {% include card.html item=post heading="h3" 
   <div class="card__body">
     <p class="card__meta">
       {{ item.topic | default: item.categories.first }}
-      {%- if item.collection == "posts" %} · <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%b %-d, %Y" }}</time>{% endif -%}
+      {{- " · " }}<time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%b %-d, %Y" }}</time>
     </p>
     <{{ heading }} class="card__title no_toc"><a href="{{ item.url | relative_url }}">{{ item.title | escape_once }}</a></{{ heading }}>
     <p class="card__text">{{ item.excerpt | markdownify | strip_html | strip | truncate: 170 }}</p>
