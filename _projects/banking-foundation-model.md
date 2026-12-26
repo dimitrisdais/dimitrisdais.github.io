@@ -12,7 +12,7 @@ links:
   - label: "Code on GitHub"
     url: https://github.com/dimitrisdais/banking-foundation-model
   - label: "LinkedIn post"
-    url: https://www.linkedin.com/posts/dimitris-dais_what-preparing-a-banking-foundation-model-ugcPost-7502493342904061953-aEjd/
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7502606629863956480/
 ---
 
 **Building a foundation model for banking sounds interesting. But what does it actually entail?**

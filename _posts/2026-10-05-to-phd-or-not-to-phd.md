@@ -1,7 +1,7 @@
 ---
 title: "To PhD or Not to PhD"
 excerpt: "Was doing a PhD the smartest way to play my cards? Years later, I am still not sure."
-date: 2026-10-03
+date: 2026-10-05
 header:
   teaser: /assets/stories/to-phd-or-not-to-phd/teaser.jpg
   teaser_alt: "Pen writing the words once upon a time on paper"
@@ -9,6 +9,8 @@ categories: ["Career"]
 links:
   - label: "Medium article"
     url: https://medium.com/@dimitrisdais/to-phd-or-not-to-phd-the-1-million-dollar-question-f7f9a09511f7
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7512753715028795392/
 toc: false
 tags:
   - phd

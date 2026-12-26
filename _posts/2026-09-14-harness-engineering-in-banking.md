@@ -11,6 +11,9 @@ tags:
   - harness-engineering
   - agentic-ai
   - governance
+links:
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7505143977176678401/
 ---
 
 **The Bank of England recently published a note on harness engineering. But it is not the only organisation now talking about it.**

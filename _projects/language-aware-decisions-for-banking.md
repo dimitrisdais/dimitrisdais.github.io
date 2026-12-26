@@ -15,6 +15,8 @@ links:
     url: https://medium.com/@dimitrisdais/from-jev-to-banking-adapting-a-decision-model-in-a-weekend-96b2a0242651
   - label: "Model on Hugging Face"
     url: https://huggingface.co/dimitrisdais/laya-banking77-typed-decisions
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7510217216802508800/
 ---
 
 **Jev is everywhere but how much of the excitement will translate into value for banks?**

@@ -11,6 +11,9 @@ tags:
   - agentic-ai
   - payments
   - governance
+links:
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7507680785194233858/
 ---
 
 **We all know KYC, Know Your Customer. But what happens when the actor interacting with a bank is no longer the customer directly, but an AI agent acting on their behalf?**
