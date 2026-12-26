@@ -27,7 +27,7 @@ Now the bill is arriving. Uber reportedly consumed its entire 2026 AI coding-too
 
 Model selection is only part of the equation. Context engineering also means controlling what is sent to the expensive model call in the first place.
 
-In our prototype, we tested one way to do this: context compression using Microsoft’s LLMLingua-2. It selectively condenses the document context while preserving the information needed for the task. The preprocessing runs locally on standard CPU infrastructure, reducing token consumption before the expensive LLM call is made.
+In this prototype, we tested one way to do this: context compression using Microsoft’s LLMLingua-2. It selectively condenses the document context while preserving the information needed for the task. The preprocessing runs locally on standard CPU infrastructure, reducing token consumption before the expensive LLM call is made.
 
 - **Compute cost is controllable.** GPT-5 maintained performance at 20% context reduction and declined moderately at 40% to 60%, while smaller models lost accuracy more quickly.
 - **Model choice dominated cost.** GPT-5 mini achieved accuracy close to GPT-5 at roughly one-fifth of the cost, while GPT-5 cost approximately 25 times as much as GPT-5 nano.

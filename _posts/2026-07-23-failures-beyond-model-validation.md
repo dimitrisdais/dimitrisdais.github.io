@@ -1,16 +1,24 @@
 ---
 title: "Most GenAI Risk Discussions Focus on Hallucinations"
 excerpt: "A model can produce a factually correct output while the wider use case still fails."
-date: 2026-07-24
+date: 2026-07-23
+header:
+  teaser: /assets/stories/failures-beyond-model-validation/teaser.jpg
+  teaser_alt: "Slide titled failures that model-only validation may miss, starting with correct output based on wrong evidence"
 categories: ["AI Governance"]
 toc: false
 tags:
   - governance
   - model-validation
   - agentic-ai
+links:
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7485936871672459264/
 ---
 
 **Most GenAI risk discussions focus on hallucinations.**
+
+![Four failures that model-only validation may miss: correct output with wrong evidence, accurate summary missing a key risk, valid action with wrong authority, human approval as an ineffective control](/assets/stories/failures-beyond-model-validation/visual.webp)
 
 This is understandable. If a model fabricates a figure, invents a source or produces an unsupported conclusion, the failure is relatively easy to recognise and explain.
 
