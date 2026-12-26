@@ -9,6 +9,8 @@ topic: "Generative AI"
 links:
   - label: "Notebook on GitHub"
     url: https://github.com/dimitrisdais/generative-ai-lab/blob/main/notebooks/blog_to_video_ai_generator.ipynb
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7331643919463583744/
 ---
 
 Imagine writing a blog post and turning it into a narrated video — complete with visuals — entirely through AI. No manual video editing, no graphic design, no voice recording. Just a sequence of automated steps powered by different generative AI models, each contributing to a part of the creative process.
