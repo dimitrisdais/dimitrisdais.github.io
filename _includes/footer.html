@@ -1,4 +1,4 @@
-{% comment %}Replaces the theme's footer: same links and copyright, without the feed button and the "Powered by" line.{% endcomment %}
+{% comment %}Replaces the theme's footer: only the profile links, no feed button, copyright or "Powered by" line.{% endcomment %}
 <div class="page__footer-follow">
   <ul class="social-icons">
     {% for link in site.footer.links %}
@@ -6,5 +6,3 @@
     {% endfor %}
   </ul>
 </div>
-
-<div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} <a href="{{ site.url }}">{{ site.copyright }}</a>.</div>
