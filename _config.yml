@@ -146,8 +146,8 @@ defaults:
       path: "assets"
     values:
       sitemap: false
-  # Google Search Console verification file: must be served, not indexed
+  # Google Search Console verification files: must be served, not indexed
   - scope:
-      path: "google66458b05821dbc56.html"
+      path: "google*.html"
     values:
       sitemap: false
