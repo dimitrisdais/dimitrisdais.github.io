@@ -1,0 +1,16 @@
+<link rel="icon" type="image/png" href="{{ '/assets/images/favicon.png' | relative_url }}">
+{% if page.collection == "posts" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.excerpt | markdownify | strip_html | strip | jsonify }},
+  "image": {{ page.header.teaser | default: site.og_image | absolute_url | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  {% if page.last_modified_at %}"dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},{% endif %}
+  "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
+  "author": { "@type": "Person", "name": {{ site.author.name | jsonify }}, "url": {{ "/" | absolute_url | jsonify }} }
+}
+</script>
+{% endif %}

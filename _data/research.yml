@@ -1,0 +1,49 @@
+# Publications, whitepapers, talks and presentations, shown on /research/.
+# type: publication | whitepaper | talk | presentation
+# featured: true (optional) puts an entry at the top of its group
+# projects (optional): file names from _projects/, without .md
+- type: publication
+  title: "Automatic crack classification and segmentation on masonry surfaces using convolutional neural networks and transfer learning"
+  authors: "D. Dais, İ. E. Bal, E. Smyrou, V. Sarhosis"
+  venue: "Automation in Construction"
+  year: 2021
+  url: https://doi.org/10.1016/j.autcon.2021.103606
+  projects: [masonry-crack-detection]
+  featured: true
+- type: publication
+  title: "Novel invisible markers for monitoring cracks on masonry structures"
+  authors: "İ. E. Bal, D. Dais, E. Smyrou, V. Sarhosis"
+  venue: "Construction and Building Materials"
+  year: 2021
+  url: https://doi.org/10.1016/j.conbuildmat.2021.124013
+- type: publication
+  title: "Quantification of damage evolution in masonry walls subjected to induced seismicity"
+  authors: "V. Sarhosis, D. Dais, E. Smyrou, İ. E. Bal, A. Drougkas"
+  venue: "Engineering Structures"
+  year: 2021
+  url: https://doi.org/10.1016/j.engstruct.2021.112529
+- type: publication
+  title: "Seismic intervention options for multi-tiered Nepalese Pagodas: The case study of Jaisedewal temple"
+  authors: "D. Dais, V. Sarhosis, E. Smyrou, İ. E. Bal"
+  venue: "Engineering Failure Analysis"
+  year: 2021
+  url: https://doi.org/10.1016/j.engfailanal.2021.105262
+- type: publication
+  title: "Monitoring of a Historical Masonry Structure in Case of Induced Seismicity"
+  authors: "İ. E. Bal, D. Dais, E. Smyrou, V. Sarhosis"
+  venue: "International Journal of Architectural Heritage"
+  year: 2020
+  url: https://doi.org/10.1080/15583058.2020.1719230
+- type: publication
+  title: "Evaluation of modelling strategies for estimating cumulative damage on Groningen masonry buildings due to recursive induced earthquakes"
+  authors: "V. Sarhosis, D. Dais, E. Smyrou, İ. E. Bal"
+  venue: "Bulletin of Earthquake Engineering"
+  year: 2019
+  url: https://doi.org/10.1007/s10518-018-00549-1
+- type: publication
+  title: "Comparison of polarity in Groningen data with that of other natural and induced seismicity records, and implications in hazard and risk models"
+  authors: "İ. E. Bal, E. Smyrou, D. Dais"
+  venue: "Bulletin of Earthquake Engineering"
+  year: 2018
+  url: https://doi.org/10.1007/s10518-018-0517-3
+  projects: [obspy-tutorial]

@@ -1,0 +1,153 @@
+# Site configuration. Restart the local server after changing this file.
+# Theme options: https://mmistakes.github.io/minimal-mistakes/docs/configuration/
+
+remote_theme             : "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin    : "default"
+
+# Site
+locale                   : "en-US"
+title                    : "Artificial, But Not Superficial"
+title_separator          : "-"
+name                     : "Dimitris Dais"
+description              : "Personal website of Dimitris Dais, PhD: AI engineering, research, technical articles and open-source projects."
+url                      : "https://dimitrisdais.github.io"
+baseurl                  : ""
+repository               : "dimitrisdais/dimitrisdais.github.io"
+copyright                : "Dimitris Dais"
+words_per_minute         : 200
+teaser                   : "/assets/images/default-teaser.jpg"  # listing image when an entry has none
+og_image                 : "/assets/images/default-teaser.jpg"  # sharing image when a page has none
+enable_copy_code_button  : true
+
+# Search (built in, runs in the browser)
+search                   : true
+search_full_content      : true
+
+# Analytics: GoatCounter, dashboard at https://dimitrisdais.goatcounter.com
+# Only production builds include the script. Empty the code to switch tracking off.
+analytics:
+  provider               : "custom"
+  goatcounter_code       : "dimitrisdais"
+
+# Identity: published as structured data on the homepage
+social:
+  type                   : Person
+  name                   : "Dimitris Dais"
+  links:
+    - "https://www.linkedin.com/in/dimitris-dais/"
+    - "https://github.com/dimitrisdais"
+    - "https://huggingface.co/dimitrisdais"
+    - "https://medium.com/@dimitrisdais"
+    - "https://www.researchgate.net/profile/Dimitris-Dais"
+    - "https://www.youtube.com/channel/UCuSdAarhISVQzV2GhxaErsg"
+
+# Author sidebar
+author:
+  name                   : "Dimitris Dais"
+  avatar                 : "/assets/images/dimitris-dais.jpg"
+  bio                    : "AI Solution Architecture & Engineering<br>GenAI & Agentic AI<br>PhD, MSc, MEng"
+  location               : "Rotterdam, NL"
+  links:
+    - label: "Email"
+      icon: "fas fa-envelope"
+      url: "mailto:dimitris.dais.phd@gmail.com"
+    - label: "LinkedIn"
+      icon: "fab fa-linkedin"
+      url: "https://www.linkedin.com/in/dimitris-dais/"
+    - label: "GitHub"
+      icon: "fab fa-github"
+      url: "https://github.com/dimitrisdais"
+    - label: "Hugging Face"
+      icon: "fas fa-robot"
+      url: "https://huggingface.co/dimitrisdais"
+    - label: "Medium"
+      icon: "fab fa-medium"
+      url: "https://medium.com/@dimitrisdais"
+    - label: "ResearchGate"
+      icon: "fab fa-researchgate"
+      url: "https://www.researchgate.net/profile/Dimitris-Dais"
+    - label: "YouTube"
+      icon: "fab fa-youtube"
+      url: "https://www.youtube.com/channel/UCuSdAarhISVQzV2GhxaErsg"
+
+footer:
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:dimitris.dais.phd@gmail.com"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/dimitris-dais/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/dimitrisdais"
+
+# Build
+include:
+  - _pages
+exclude:
+  - README.md
+markdown                 : kramdown
+highlighter              : rouge
+excerpt_separator        : "\n\n"
+kramdown:
+  input                  : GFM
+  toc_levels             : 2..3
+sass:
+  style                  : compressed
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-feed
+  - jekyll-sitemap
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+category_archive:
+  type                   : liquid
+  path                   : /topics/
+tag_archive:
+  type                   : liquid
+  path                   : /tags/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: story
+      permalink: /stories/:title/
+      author_profile: true
+      read_time: true
+      show_date: true
+      share: true
+      related: true
+      toc: true
+      toc_sticky: true
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+      author_profile: true
+      toc: true
+      toc_sticky: true
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+  # Carousel PDFs belong to their page
+  - scope:
+      path: "assets"
+    values:
+      sitemap: false
+  # Google Search Console verification file: must be served, not indexed
+  - scope:
+      path: "google66458b05821dbc56.html"
+    values:
+      sitemap: false

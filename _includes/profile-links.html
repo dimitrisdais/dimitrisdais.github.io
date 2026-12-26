@@ -1,0 +1,5 @@
+<p class="profile-links">
+  {%- for link in site.author.links %}
+  <a href="{{ link.url }}" class="btn btn--inverse"><i class="{{ link.icon }}" aria-hidden="true"></i> {{ link.label }}</a>
+  {%- endfor %}
+</p>

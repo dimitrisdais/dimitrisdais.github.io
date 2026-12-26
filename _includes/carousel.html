@@ -1,0 +1,32 @@
+{%- comment -%}
+Scrollable slides. Files next to the thumbnail: slide-1.webp, slide-2.webp, ... and slides.pdf.
+Usage, once per page: {% include carousel.html titles="First slide|Second slide" %}
+{%- endcomment -%}
+{%- assign folder = page.header.teaser | split: "/teaser" | first -%}
+{%- assign titles = include.titles | split: "|" -%}
+<div class="carousel">
+<div class="carousel__track" tabindex="0" role="region" aria-label="Slides">
+{%- for title in titles %}
+<img src="{{ folder }}/slide-{{ forloop.index }}.webp" alt="Slide {{ forloop.index }}: {{ title | escape }}" width="1200" height="1200"{% unless forloop.first %} loading="lazy"{% endunless %}>
+{%- endfor %}
+</div>
+<div class="carousel__bar">
+<button type="button" class="btn btn--inverse" data-step="-1" aria-label="Previous slide">&#8592;</button>
+<span class="carousel__count" aria-live="polite">1 / {{ titles.size }}</span>
+<button type="button" class="btn btn--inverse" data-step="1" aria-label="Next slide">&#8594;</button>
+<a href="{{ folder }}/slides.pdf">Open as PDF</a>
+</div>
+</div>
+<script>
+(function (box) {
+  var track = box.querySelector(".carousel__track"), count = box.querySelector(".carousel__count"), total = track.children.length;
+  function current() { return Math.round(track.scrollLeft / track.clientWidth); }
+  box.querySelectorAll("button").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var next = (current() + Number(button.dataset.step) + total) % total;
+      track.scrollTo({ left: next * track.clientWidth, behavior: "smooth" });
+    });
+  });
+  track.addEventListener("scroll", function () { count.textContent = current() + 1 + " / " + total; });
+})(document.querySelector(".carousel"));
+</script>

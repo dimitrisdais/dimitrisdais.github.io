@@ -1,0 +1,15 @@
+{%- comment -%} Buttons for the `links` of a story or project; the icon follows from the address. {%- endcomment -%}
+{%- if page.links %}
+<p class="page-links">
+  {%- for link in page.links %}
+  {%- assign icon = "fas fa-link" %}
+  {%- if link.url contains "github.com" %}{% assign icon = "fab fa-github" %}
+  {%- elsif link.url contains "linkedin.com" %}{% assign icon = "fab fa-linkedin" %}
+  {%- elsif link.url contains "medium.com" %}{% assign icon = "fab fa-medium" %}
+  {%- elsif link.url contains "huggingface.co" %}{% assign icon = "fas fa-robot" %}
+  {%- elsif link.url contains "youtu" %}{% assign icon = "fab fa-youtube" %}
+  {%- elsif link.url contains "doi.org" %}{% assign icon = "fas fa-file-alt" %}{% endif %}
+  <a href="{{ link.url | relative_url }}" class="btn btn--inverse"><i class="{{ icon }}" aria-hidden="true"></i> {{ link.label }}</a>
+  {%- endfor %}
+</p>
+{% endif %}

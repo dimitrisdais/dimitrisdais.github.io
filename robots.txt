@@ -1,0 +1,7 @@
+---
+---
+# All crawlers are welcome, including AI search crawlers.
+User-agent: *
+Allow: /
+
+Sitemap: {{ "/sitemap.xml" | absolute_url }}

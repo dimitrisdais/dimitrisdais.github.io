@@ -1,0 +1,12 @@
+---
+layout: single
+---
+{% include links.html %}
+{{ content }}
+{%- assign research = site.data.research | where_exp: "entry", "entry.projects contains page.slug" %}
+{% if research.size > 0 %}
+<h2 id="related-research">Related research</h2>
+<ul class="research-list">
+  {% for entry in research %}{% include research-item.html item=entry %}{% endfor %}
+</ul>
+{% endif %}

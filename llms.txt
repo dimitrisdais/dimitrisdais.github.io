@@ -1,0 +1,20 @@
+---
+layout: null
+sitemap: false
+---
+# {{ site.name }}
+
+> {{ site.description }}
+
+## Projects
+{% assign projects = site.projects | sort: "date" | reverse %}{% for item in projects %}
+- [{{ item.title }}]({{ item.url | absolute_url }}): {{ item.excerpt | strip_html | strip }}{% endfor %}
+
+## Stories
+{% for item in site.posts %}
+- [{{ item.title }}]({{ item.url | absolute_url }}): {{ item.excerpt | strip_html | strip }}{% endfor %}
+
+## More
+
+- [Research]({{ "/research/" | absolute_url }})
+- [About]({{ "/about/" | absolute_url }})

@@ -1,0 +1,7 @@
+{%- comment -%} One entry of _data/research.yml. Usage: {% include research-item.html item=entry %} {%- endcomment -%}
+{%- assign item = include.item -%}
+<li class="research-item">
+  <a class="research-item__title" href="{{ item.url | relative_url }}">{{ item.title | escape_once }}</a><br>
+  {% if item.authors %}{{ item.authors }}. {% endif %}<em>{{ item.venue }}</em>, {{ item.year }}.
+  {%- for id in item.projects %}{% assign project = site.projects | where: "slug", id | first %} <a href="{{ project.url | relative_url }}">Project: {{ project.title }}</a>{% endfor %}
+</li>
