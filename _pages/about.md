@@ -27,7 +27,7 @@ Designing and delivering enterprise GenAI and agentic AI solutions for financial
 - Developed enterprise agentic AI solutions integrating domain ontologies, knowledge retrieval and tool calling for banking workflows
 - Built agentic workflows for [automated prompt](https://github.com/dimitrisdais/databricks-agent-optimization-lab) and [harness optimisation](https://github.com/dimitrisdais/financial-agent-harness-lab), synthetic dataset generation and LLM-as-judge evaluation
 - Contributed to business development & technical pre-sales through client engagements, solution workshops & thought leadership
-- Whitepapers: [Autonomy Unlocked](https://zandersgroup.com/en/insights/resources/autonomy-unlocked-a-blueprint-for-agentic-ai-in-financial-services) (agentic AI blueprint for finance), [Managing Agentic AI Risk](https://zandersgroup.com/en/insights/resources/managing-agentic-ai-risk-control-and-validation-for-financial-institutions) (controls and validation for banks)
+- Whitepapers: [Autonomy Unlocked - A Blueprint for Agentic AI in Financial Services](https://zandersgroup.com/en/insights/resources/autonomy-unlocked-a-blueprint-for-agentic-ai-in-financial-services), [Managing Agentic AI Risk - Control and Validation for Financial Institutions](https://zandersgroup.com/en/insights/resources/managing-agentic-ai-risk-control-and-validation-for-financial-institutions)
 
 ---
 

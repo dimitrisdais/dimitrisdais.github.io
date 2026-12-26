@@ -1,7 +1,7 @@
 ---
 title: "How Quickly Can Banks Adopt New AI Tools?"
 excerpt: "New AI capabilities reach enterprise platforms within weeks. Can banks make them available to their teams at the same pace?"
-date: 2026-11-22
+date: 2026-11-23
 header:
   teaser: /assets/stories/how-quickly-can-banks-adopt-new-ai-tools/teaser.jpg
   teaser_alt: "How quickly can banks adopt new AI tools? Average AI Index score up 26% across 50 banks, and Jev launched on 15 September"
