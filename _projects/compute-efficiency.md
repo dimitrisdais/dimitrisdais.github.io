@@ -11,6 +11,8 @@ toc: false
 links:
   - label: "Code on GitHub"
     url: https://github.com/dimitrisdais/compute-efficiency
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7487386456131317760/
 ---
 
 **The illusion of limitless AI compute is ending.**

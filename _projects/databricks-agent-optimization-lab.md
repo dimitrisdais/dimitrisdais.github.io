@@ -1,7 +1,7 @@
 ---
 title: "Databricks Agent Optimization Lab"
 excerpt: "A reproducible workflow for automated agent optimization on Databricks Free Edition, with DSPy/GEPA, MLflow evaluation and prompt versioning."
-date: 2026-12-22
+date: 2026-12-23
 header:
   teaser: /assets/projects/databricks-agent-optimization-lab/teaser.jpg
   teaser_alt: "Agent optimization workflow on Databricks: Unity Catalog, DSPy solver, evaluation, GEPA optimizer and final evaluation"
@@ -10,6 +10,8 @@ featured: true
 links:
   - label: "Code on GitHub"
     url: https://github.com/dimitrisdais/databricks-agent-optimization-lab
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7541397280721903616/
   - label: "Medium article"
     url: https://medium.com/@dimitrisdais/optimizing-ai-agents-on-databricks-what-gepa-learns-and-how-to-guide-it-2ef79dd6ae40
   - label: "Dataset on Hugging Face"

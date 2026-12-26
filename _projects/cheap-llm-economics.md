@@ -11,6 +11,8 @@ toc: false
 links:
   - label: "Code on GitHub"
     url: https://github.com/dimitrisdais/cheap-llm-economics
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7497533299150622720/
 ---
 
 **You would not use your most senior and expensive employee for every task. Why do it with AI?**
