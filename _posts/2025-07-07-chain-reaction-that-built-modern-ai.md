@@ -19,6 +19,9 @@ tags:
   - foundation-models
   - multimodal
   - generative-ai
+links:
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7348252070124158977/
 ---
 
 In less than a decade, artificial intelligence has gone from niche academic models to everyday assistants that generate images, answer questions, and write code. Behind this explosion of capabilities lies a series of architectural breakthroughs, scaling laws, training methods, and open-source movements — each unlocking a new wave of progress.

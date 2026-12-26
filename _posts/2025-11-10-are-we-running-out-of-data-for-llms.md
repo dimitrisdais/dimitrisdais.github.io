@@ -15,6 +15,9 @@ tags:
   - llm
   - data-curation
   - foundation-models
+links:
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7396447416071200768/
 ---
 
 For years, the recipe for building better LLMs was simple: collect more data, train a larger model, and expect better performance. That approach may soon reach its natural limit. Research such as [**Will We Run Out of Data?**](https://arxiv.org/abs/2211.04325) suggests that the pool of high-quality, human-generated text could be largely consumed within this decade. The internet is no longer an endless source of linguistic diversity; much of it has already been scraped, filtered, and reused.

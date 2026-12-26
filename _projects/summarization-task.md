@@ -9,6 +9,8 @@ topic: "Language Models"
 links:
   - label: "Notebook on GitHub"
     url: https://github.com/dimitrisdais/generative-ai-lab/blob/main/notebooks/summarization_task.ipynb
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7334143381008228352/
 ---
 
 In the current language model ecosystem, text summarization plays a central role in many applications—from streamlining documents and academic literature to extracting key insights from lengthy reports. As the demand for summarization increases, so does the number of models and tools available to perform the task.

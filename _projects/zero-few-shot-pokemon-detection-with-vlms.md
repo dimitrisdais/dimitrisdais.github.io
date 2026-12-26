@@ -9,6 +9,8 @@ topic: "Computer Vision"
 links:
   - label: "Notebook on GitHub"
     url: https://github.com/dimitrisdais/generative-ai-lab/blob/main/notebooks/zero_few_shot_pokemon_detection_with_vlms.ipynb
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7335929504781029376/
 ---
 
 Building an AI system for image or video understanding typically requires large labeled datasets and extensive training. However, in many real-world scenarios:
