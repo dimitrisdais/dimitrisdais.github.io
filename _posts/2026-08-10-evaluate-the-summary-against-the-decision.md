@@ -11,6 +11,9 @@ tags:
   - summarization
   - llm-evaluation
   - finance
+links:
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7492474953620160512/
 ---
 
 **If a summary is going to support a decision, it should be evaluated against that decision, not just by how much of the original text it preserves.**

@@ -11,6 +11,9 @@ tags:
   - foundation-models
   - fraud-detection
   - credit-risk
+links:
+  - label: "LinkedIn post"
+    url: https://www.linkedin.com/feed/update/urn:li:activity:7500069945951551488/
 ---
 
 **What if a bank had a model that had already learned the patterns of banking behaviour before it was asked to solve a specific problem?**
