@@ -4,6 +4,7 @@ excerpt: "From Transformers to ChatGPT, this blog traces the breakthroughs that 
 date: 2025-07-07
 header:
   teaser: /assets/stories/chain-reaction-that-built-modern-ai/teaser.jpg
+  teaser_alt: "Diagram of the three training steps behind ChatGPT: supervised policy, reward model and reinforcement learning"
 categories: ["Generative AI"]
 tags:
   - transformers
@@ -41,7 +42,7 @@ Before Transformers, tasks like machine translation relied heavily on **RNNs** (
 
 Transformers eliminated recurrence entirely. Instead, they used a mechanism called **self-attention**, allowing the model to process all words in a sentence at once and determine which ones are most relevant to each position. This innovation enabled parallel processing, faster training, and deeper contextual understanding.
 
-![Transformer Architecture.](/assets/stories/chain-reaction-that-built-modern-ai/the-transformer-model-architecture.webp)  
+![Transformer architecture with an encoder stack on the left and a decoder stack on the right](/assets/stories/chain-reaction-that-built-modern-ai/the-transformer-model-architecture.webp)  
 *The Transformer - model architecture. Adapted from [Vaswani et al. (2017)](https://arxiv.org/abs/1706.03762).*
 
 ---
@@ -59,7 +60,7 @@ The following example from the original paper demonstrates how different attenti
 - One head links the possessive **“its”** to its referent **“Law”**, performing what is known as **anaphora resolution**—the process of determining what a pronoun refers to.
 - Another head focuses on **“application”**, showing how attention can follow grammatical or semantic roles.
 
-![Transformer Self-Attention Anaphora Example.](/assets/stories/chain-reaction-that-built-modern-ai/transformer-attention-anaphora.webp)  
+![Attention lines between the words of a sentence, linking its to Law and application](/assets/stories/chain-reaction-that-built-modern-ai/transformer-attention-anaphora.webp)  
 *Visualizing attention from two different heads in the Transformer’s encoder (layer 5). The model captures how the word **“its”** relates to **“Law”** and **“application”**, learning grammatical and semantic dependencies during training. Adapted from [Vaswani et al. (2017)](https://arxiv.org/abs/1706.03762).*
 
 ---
@@ -86,7 +87,7 @@ In 2018, researchers at Google introduced [*BERT: Pre-training of Deep Bidirecti
 
 While Transformers had already shown impressive results in translation and generation tasks, BERT demonstrated that a Transformer **encoder** could be pretrained on large volumes of text and then **fine-tuned** for a variety of downstream tasks — achieving state-of-the-art results across the board.
 
-![BERT Pre-training and Fine-tuning.](/assets/stories/chain-reaction-that-built-modern-ai/bert-pretraining-finetuning.webp)  
+![BERT pre-training on unlabeled sentence pairs, then fine-tuning on tasks such as question answering](/assets/stories/chain-reaction-that-built-modern-ai/bert-pretraining-finetuning.webp)  
 *BERT pre-training and fine-tuning flow. Adapted from [Devlin et al. (2018)](https://arxiv.org/abs/1810.04805).*
 
 ---
@@ -157,7 +158,7 @@ GPT-3 scaled up the GPT-2 architecture by over 100× in size and data, proving t
 
 This is illustrated below, where the largest model (175B) achieves high accuracy on a task after just a handful of examples. Smaller models (13B, 1.3B) barely improve, even with more examples — highlighting that **scaling unlocks in-context learning**.
 
-![In-context Learning Improves with Scale.](/assets/stories/chain-reaction-that-built-modern-ai/gpt3-incontext-learning-curve.webp)  
+![Accuracy against number of examples in context: the 175B-parameter model improves far more than the 13B and 1.3B models](/assets/stories/chain-reaction-that-built-modern-ai/gpt3-incontext-learning-curve.webp)  
 *Larger models learn better from fewer examples. With only prompt-level context, GPT-3 demonstrates few-shot generalization across tasks. Adapted from [Brown et al. (2020)](https://arxiv.org/abs/2005.14165).*
 
 ---
@@ -197,7 +198,7 @@ This simple adaptation enabled the model to:
 
 > Like words in a sentence, patches are embedded and passed through self-attention layers — allowing ViT to capture long-range dependencies in visual input.
 
-![ViT Architecture.](/assets/stories/chain-reaction-that-built-modern-ai/vit-patch-encoder.webp)  
+![Vision Transformer: an image is split into patches that are embedded and passed through a transformer encoder](/assets/stories/chain-reaction-that-built-modern-ai/vit-patch-encoder.webp)  
 *ViT splits an image into fixed-size patches and feeds them to a Transformer encoder, just like tokens in a sentence. Adapted from [Dosovitskiy et al. (2020)](https://arxiv.org/abs/2010.11929).*
 
 ---
@@ -234,7 +235,7 @@ It is trained with a simple contrastive objective:
 
 This allows CLIP to map both images and texts into the **same latent space**, where semantic similarity aligns — enabling zero-shot classification, retrieval, and more.
 
-![CLIP Architecture.](/assets/stories/chain-reaction-that-built-modern-ai/clip-architecture.webp)  
+![CLIP: contrastive pre-training of a text and an image encoder, then zero-shot prediction from label text](/assets/stories/chain-reaction-that-built-modern-ai/clip-architecture.webp)  
 *CLIP learns by pairing images and texts in a shared embedding space. At inference, it compares an input image to text prompts like “a photo of a dog” to make zero-shot predictions. Adapted from [Radford et al. (2021)](https://arxiv.org/abs/2103.00020).*
 
 ---
@@ -288,7 +289,7 @@ Instead, it builds a **feature space** where images with similar content land cl
 
 That is where attention maps come in.
 
-![DINO Attention Maps.](/assets/stories/chain-reaction-that-built-modern-ai/dino-attention-maps.webp)  
+![Photos of animals, objects and scenes next to DINO attention maps that outline the main subject](/assets/stories/chain-reaction-that-built-modern-ai/dino-attention-maps.webp)  
 *Attention heads in DINO-trained ViTs highlight meaningful regions — even without being told what objects are. Adapted from [Caron et al. (2021)](https://arxiv.org/abs/2104.14294).*
 
 In the figure above, DINO's attention heads have learned to focus on the **main object** in each image — a dog, boat, or bird — *without* seeing object labels or annotations. The model learns where to look, just by matching views of the same scene.
@@ -373,7 +374,7 @@ The core idea behind LLaMA was that **model quality comes from training strategy
 
 This approach paid off: LLaMA-13B outperformed GPT-3 (175B) on multiple benchmarks, despite being nearly 10× smaller.
 
-![Training loss vs. tokens for LLaMA models](/assets/stories/chain-reaction-that-built-modern-ai/llama-training-loss-vs-tokens.webp)  
+![Training loss against tokens for LLaMA 7B, 13B, 33B and 65B: larger models reach a lower loss](/assets/stories/chain-reaction-that-built-modern-ai/llama-training-loss-vs-tokens.webp)  
 *Training loss vs. tokens for LLaMA models. Smaller models continue improving with more data — a deliberate choice to enhance inference efficiency. Adapted from [Touvron et al. (2023)](https://arxiv.org/abs/2302.13971).*
 
 ---
@@ -412,7 +413,7 @@ In 2023, two breakthroughs made it possible to fine-tune large language models o
 
 The difference between full fine-tuning, LoRA, and QLoRA is best seen visually.
 
-![Finetuning comparison: Full, LoRA, and QLoRA](/assets/stories/chain-reaction-that-built-modern-ai/qlora-finetuning-flow.webp)  
+![Comparison of full finetuning, LoRA and QLoRA, showing where optimizer state, adapters and base model are kept](/assets/stories/chain-reaction-that-built-modern-ai/qlora-finetuning-flow.webp)  
 *How memory usage is reduced across fine-tuning methods. Adapted from [Dettmers et al. (2023)](https://arxiv.org/abs/2305.14314).*
 
 In full fine-tuning, everything is updated — requiring massive memory and compute.  
@@ -460,7 +461,7 @@ This process aligned the model with **human values and expectations**, encouragi
 
 > Think of RLHF as giving the model a sense of social intelligence — not just grammar, but grace.
 
-![RLHF process used in ChatGPT](/assets/stories/chain-reaction-that-built-modern-ai/chatgpt-rlhf-diagram.webp)  
+![Three training steps behind ChatGPT: supervised policy, reward model and reinforcement learning with PPO](/assets/stories/chain-reaction-that-built-modern-ai/chatgpt-rlhf-diagram.webp)  
 *How RLHF works in practice: human demonstrations → preference modeling → reward-based fine-tuning. Adapted from [OpenAI’s ChatGPT page](https://openai.com/index/chatgpt/).*
 
 ---

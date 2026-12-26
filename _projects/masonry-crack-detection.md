@@ -4,6 +4,7 @@ excerpt: "Deep learning for crack classification and segmentation on photos of m
 date: 2021-05-01
 header:
   teaser: /assets/projects/masonry-crack-detection/teaser.jpg
+  teaser_alt: "Three views of a masonry wall with the detected crack marked in red"
 topic: "Computer Vision"
 featured: true
 toc: false

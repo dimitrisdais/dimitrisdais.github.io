@@ -4,6 +4,7 @@ excerpt: "A summary may still look close to the source while losing the one numb
 date: 2026-08-10
 header:
   teaser: /assets/stories/evaluate-the-summary-against-the-decision/teaser.jpg
+  teaser_alt: "Slide on question coverage: can the summary still answer the questions that matter?"
 categories: ["Language Models"]
 toc: false
 tags:

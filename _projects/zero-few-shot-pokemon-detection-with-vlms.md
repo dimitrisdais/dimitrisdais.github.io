@@ -4,6 +4,7 @@ excerpt: "Explore how zero-shot and few-shot techniques using CLIP, Grounding DI
 date: 2025-06-03
 header:
   teaser: /assets/projects/zero-few-shot-pokemon-detection-with-vlms/teaser.jpg
+  teaser_alt: "Video frame with a detection box around the Pokémon Mewtwo"
 topic: "Computer Vision"
 links:
   - label: "Notebook on GitHub"
@@ -56,7 +57,7 @@ The example below shows CLIP's predictions across selected frames from the test 
 - The model is limited to a single prediction per frame, even when multiple Pokémon are clearly present.
 - In the final row, where no prompted Pokémon appear, CLIP produces incorrect guesses—often influenced by dominant colors (e.g., blue areas predicted as Squirtle, red/orange as Charmander).
 
-![Zero-shot predictions from CLIP on Pokémon frames.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/clip-zero-shot-pokemon-predictions.webp)
+![Six video frames with CLIP zero-shot scores: Squirtle, Bulbasaur, Pikachu and Charmander are recognised, while frames without them still get a label](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/clip-zero-shot-pokemon-predictions.webp)
 
 ---
 
@@ -71,7 +72,7 @@ To go beyond zero-shot limitations, we adopt a **few-shot classification** strat
 
 This method improves prediction accuracy while requiring only a handful of labeled examples per class.
 
-![Labeled Pokémon images from Kaggle dataset for few-shot learning.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/kaggle-pokemon-fewshot-samples.webp)
+![Sample images of Gyarados, Meowth, Charmander and Haunter from the Kaggle dataset](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/kaggle-pokemon-fewshot-samples.webp)
 
 ---
 
@@ -82,15 +83,15 @@ This method improves prediction accuracy while requiring only a handful of label
 - Non-Pokémon elements like people or Pokéballs sometimes trigger incorrect predictions.
 - The confidence threshold can be adjusted to filter out low-certainty predictions and reduce noise in such edge cases.
 
-![Few-shot classification using CLIP prototypes.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/few-shot-clip-pokemon-predictions-v1.webp)
+![Few-shot predictions on five frames: Mew, Rapidash, Onix, no Pokémon detected, and Haunter for a close-up of Ash](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/few-shot-clip-pokemon-predictions-v1.webp)
 
-![Few-shot classification using CLIP prototypes.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/few-shot-clip-pokemon-predictions-v2.webp)
+![Few-shot predictions on five frames: Pidgeotto, Bulbasaur, Pikachu for a lone Pokéball, Meowth for Ash, and Haunter](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/few-shot-clip-pokemon-predictions-v2.webp)
 
-![Few-shot classification using CLIP prototypes.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/few-shot-clip-pokemon-predictions-v3.webp)
+![Few-shot predictions on five frames: Rapidash, Gyarados for a yellow bird, Onix, Charmander and Gyarados](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/few-shot-clip-pokemon-predictions-v3.webp)
 
-![Few-shot classification using CLIP prototypes.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/few-shot-clip-pokemon-predictions-v4.webp)
+![Few-shot predictions on five frames: Lapras twice, Onix twice, and Pikachu for a closed Pokéball](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/few-shot-clip-pokemon-predictions-v4.webp)
 
-![Few-shot classification using CLIP prototypes.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/few-shot-clip-pokemon-predictions-v5.webp)
+![Few-shot predictions on five frames: Onix for a landscape, Pikachu and Meowth for Ash holding Squirtle, and Pikachu twice](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/few-shot-clip-pokemon-predictions-v5.webp)
 
 ---
 
@@ -113,9 +114,9 @@ This approach highlights a practical way to improve recognition performance in z
 - Retrieved images often include unrelated elements (e.g., Ash alongside other characters), which may confuse the model.
 - Matching the visual style, resolution, and framing of the test data is important to reduce domain shift and ensure consistency.
 
-![Web-sourced images of Ash for dataset expansion.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/scrapped-images-ash.webp)
+![Ten web images of Ash, several of them also showing Pikachu or other characters](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/scrapped-images-ash.webp)
 
-![Web-sourced images of Pokéballs for dataset expansion.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/scrapped-images-pokeball.webp)
+![Ten web images of Pokéballs in different styles and colours](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/scrapped-images-pokeball.webp)
 
 ---
 
@@ -143,7 +144,7 @@ The choice of prompt can significantly influence detection performance:
 - 🧾 Listing specific classes (e.g., `"squirtle, charmander, bulbasaur"`) may yield correct detections, but with **lower confidence** or less optimal localization.
 - 🎯 This highlights Grounding DINO’s sensitivity to prompt wording—**phrasing matters** in zero-shot detection tasks.
 
-![Zero-shot detection of Squirtle using Grounding DINO.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/zero-shot-object-detection-with-grounding-dino-squirtle.webp)
+![Grounding DINO draws a box around Squirtle but labels it charmander with a score of 0.47](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/zero-shot-object-detection-with-grounding-dino-squirtle.webp)
 
 **👥 Adding 'Person' to the Prompt**
 
@@ -151,7 +152,7 @@ The choice of prompt can significantly influence detection performance:
 - 🧭 This improves relevance by reducing false positives and enabling more accurate detections.
 - 📌 In this example, the original prompt predicts a Pokémon; the updated prompt correctly identifies a person instead.
 
-![Zero-shot detection of Ash and Pokémon using Grounding DINO.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/zero-shot-object-detection-with-grounding-dino-ash.webp)
+![Grounding DINO draws a box around a close-up of Ash wearing his cap](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/zero-shot-object-detection-with-grounding-dino-ash.webp)
 
 - The model correctly detects a variety of Pokémon (e.g., Squirtle, Rapidash, Lapras) and occasionally persons (e.g., Ash, Team Rocket) when the "person" class is included in the prompt.
 - It handles multi-object scenes reasonably well, identifying multiple characters in the same frame in some cases.
@@ -159,7 +160,7 @@ The choice of prompt can significantly influence detection performance:
 - The model also confuses Pokéballs with Pokémon, even when "pokeball" is explicitly included in the prompt.
 - Some bounding boxes are imprecise or attached to the wrong object, especially when characters are occluded or small.
 
-![Zero-shot detection results using Grounding DINO.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/grounding-dino-zero-shot-detection.webp)
+![Ten video frames with Grounding DINO detection boxes around Pokémon, people and a Pokéball](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/grounding-dino-zero-shot-detection.webp)
 
 ---
 
@@ -189,7 +190,7 @@ The OWLv2 model delivers robust results across diverse Pokémon frames using the
 - ⚙️ Further refinement is possible by tuning the **minimum score threshold** to filter out lower-confidence predictions.
 - 💡 Overall, OWLv2 offers a **powerful zero-shot detection solution**—no custom training, yet it generalizes impressively across the Pokémon universe.
 
-![Zero-shot object detection using OWLv2.](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/owlv2-zero-shot-detection.webp)
+![Ten video frames with OWLv2 detection boxes around Pokémon, people and a Pokéball](/assets/projects/zero-few-shot-pokemon-detection-with-vlms/owlv2-zero-shot-detection.webp)
 
 ---
 

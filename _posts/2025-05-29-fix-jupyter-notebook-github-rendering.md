@@ -4,6 +4,7 @@ excerpt: "Troubleshoot and fix the 'Invalid Notebook' error caused by progress b
 date: 2025-05-29
 header:
   teaser: /assets/stories/fix-jupyter-notebook-github-rendering/teaser.jpg
+  teaser_alt: "GitHub page showing the Invalid Notebook error"
 categories: ["Developer Tools"]
 tags:
   - jupyter
@@ -35,7 +36,7 @@ However, these progress bars create **interactive widget metadata inside the not
 
 This means GitHub cannot display your notebook preview properly as shown below.
 
-![Invalid Notebook Error on GitHub](/assets/stories/fix-jupyter-notebook-github-rendering/invalid-notebook-error.webp)
+![GitHub page showing the Invalid Notebook error: the state key is missing from metadata.widgets](/assets/stories/fix-jupyter-notebook-github-rendering/invalid-notebook-error.webp)
 
 ---
 
@@ -45,7 +46,7 @@ The widget metadata (in the notebook JSON) contains information needed to render
 
 One common example is loading a Hugging Face summarization model in Google Colab:
 
-![Hugging Face Progress Bars causing error](/assets/stories/fix-jupyter-notebook-github-rendering/progress-bars-error.webp)
+![Colab notebook output with green Hugging Face download progress bars](/assets/stories/fix-jupyter-notebook-github-rendering/progress-bars-error.webp)
 
 ---
 
@@ -84,9 +85,9 @@ with open('notebook_cleaned.ipynb', 'w') as f:
 
 This removes progress bars but keeps textual output and warnings.
 
-![Notebook after widget cleanup (bars removed) - Google Colab view](/assets/stories/fix-jupyter-notebook-github-rendering/cleaned-notebook.webp)
+![Cleaned notebook in Google Colab with plain text instead of progress bars](/assets/stories/fix-jupyter-notebook-github-rendering/cleaned-notebook.webp)
 
-![Notebook after widget cleanup (bars removed) - GitHub rendered view](/assets/stories/fix-jupyter-notebook-github-rendering/cleaned-notebook-github.webp)
+![Cleaned notebook displayed correctly on GitHub](/assets/stories/fix-jupyter-notebook-github-rendering/cleaned-notebook-github.webp)
 
 ---
 

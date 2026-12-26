@@ -16,6 +16,7 @@ repository               : "dimitrisdais/dimitrisdais.github.io"
 copyright                : "Dimitris Dais"
 words_per_minute         : 200
 teaser                   : "/assets/images/default-teaser.jpg"  # listing image when an entry has none
+teaser_alt               : "Portrait of Dimitris Dais with the tagline Artificial, But Not Superficial"
 og_image                 : "/assets/images/default-teaser.jpg"  # sharing image when a page has none
 enable_copy_code_button  : true
 

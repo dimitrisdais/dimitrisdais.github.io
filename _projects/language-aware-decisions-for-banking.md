@@ -4,6 +4,7 @@ excerpt: "Adapting a language-aware decision model for banking through fine tuni
 date: 2026-09-28
 header:
   teaser: /assets/projects/language-aware-decisions-for-banking/teaser.jpg
+  teaser_alt: "The same customer message answered by a generative LLM and by a typed decision model"
 topic: "AI in Banking"
 featured: true
 toc: false

@@ -4,6 +4,7 @@ excerpt: "What if a bank had a model that had already learned the patterns of ba
 date: 2026-08-31
 header:
   teaser: /assets/stories/financial-foundation-models-for-banking/teaser.jpg
+  teaser_alt: "Diagram of banking activity feeding one foundation model that serves fraud detection, credit risk, recommendations and recurring payments"
 categories: ["AI in Banking"]
 toc: false
 tags:

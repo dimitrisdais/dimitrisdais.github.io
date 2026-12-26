@@ -4,6 +4,7 @@ excerpt: "Download and process earthquake data with ObsPy and Python."
 date: 2020-04-26
 header:
   teaser: /assets/projects/obspy-tutorial/teaser.jpg
+  teaser_alt: "Map of earthquakes coloured by magnitude, next to a seismic record before and after filtering"
 topic: "Earthquake Engineering"
 toc: false
 links:

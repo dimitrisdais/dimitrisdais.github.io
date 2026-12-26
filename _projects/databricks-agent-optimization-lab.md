@@ -4,6 +4,7 @@ excerpt: "A reproducible workflow for automated agent optimization on Databricks
 date: 2026-12-22
 header:
   teaser: /assets/projects/databricks-agent-optimization-lab/teaser.jpg
+  teaser_alt: "Agent optimization workflow on Databricks: Unity Catalog, DSPy solver, evaluation, GEPA optimizer and final evaluation"
 topic: "Agentic AI"
 featured: true
 links:

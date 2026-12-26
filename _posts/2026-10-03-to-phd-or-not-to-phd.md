@@ -4,6 +4,7 @@ excerpt: "Was doing a PhD the smartest way to play my cards? Years later, I am s
 date: 2026-10-03
 header:
   teaser: /assets/stories/to-phd-or-not-to-phd/teaser.jpg
+  teaser_alt: "Pen writing the words once upon a time on paper"
 categories: ["Career"]
 links:
   - label: "Medium article"

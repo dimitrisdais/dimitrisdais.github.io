@@ -4,6 +4,7 @@ excerpt: "As the internet’s supply of human-generated text reaches its limit, 
 date: 2025-11-10
 header:
   teaser: /assets/stories/are-we-running-out-of-data-for-llms/teaser.jpg
+  teaser_alt: "Film still of a puzzled man with the caption: Where is high-quality data for LLM training?"
 categories: ["Language Models"]
 tags:
   - datasets
@@ -38,7 +39,7 @@ In computer vision, [**ImageNet**](https://www.image-net.org/) offered a single,
 
 [**Yang Liu et al.**](https://link.springer.com/article/10.1007/s10462-025-11403-7) conducted a comprehensive review of **303 datasets across 32 domains** and observed that the rapid development of LLMs has outpaced the creation of a cohesive ecosystem for pre-training corpora. The study calls for a **robust and standardized dataset ecosystem** to ensure reproducibility and comparability across projects.
 
-![Timeline of Representative LLM Datasets](/assets/stories/are-we-running-out-of-data-for-llms/yang-et-al-llm-datasets.webp)  
+![Timeline from 2007 to 2024 of LLM datasets for pre-training, instruction fine-tuning, preference and evaluation](/assets/stories/are-we-running-out-of-data-for-llms/yang-et-al-llm-datasets.webp)  
 *Timeline of representative LLM datasets. Adapted from [Yang Liu et al. (2025)](https://doi.org/10.1007/s10462-025-11403-7).*
 
 ---

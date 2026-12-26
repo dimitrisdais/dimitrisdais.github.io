@@ -4,6 +4,7 @@ excerpt: "Benchmarking GenAI compute efficiency through context compression and 
 date: 2026-07-27
 header:
   teaser: /assets/projects/compute-efficiency/teaser.jpg
+  teaser_alt: "Chart of accuracy against normalized cost for GPT-5, GPT-5 mini and GPT-5 nano at different levels of context reduction"
 topic: "Language Models"
 featured: true
 toc: false

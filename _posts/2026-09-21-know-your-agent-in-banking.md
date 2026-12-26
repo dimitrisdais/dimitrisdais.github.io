@@ -4,6 +4,7 @@ excerpt: "We all know KYC, Know Your Customer. But what happens when the actor i
 date: 2026-09-21
 header:
   teaser: /assets/stories/know-your-agent-in-banking/teaser.jpg
+  teaser_alt: "Slide on agent identity in banking with the logos of Visa, Mastercard, Ant International and Worldline"
 categories: ["AI in Banking"]
 toc: false
 tags:

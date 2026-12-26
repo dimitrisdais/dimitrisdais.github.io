@@ -5,7 +5,7 @@ Card for a story or project. Usage: {% include card.html item=post heading="h3" 
 {%- assign heading = include.heading | default: "h2" -%}
 {%- assign teaser = item.header.teaser | default: site.teaser -%}
 <article class="card">
-  <img class="card__image" src="{{ teaser | relative_url }}" alt="" width="1200" height="675" loading="lazy">
+  <img class="card__image" src="{{ teaser | relative_url }}" alt="{{ item.header.teaser_alt | default: site.teaser_alt | escape }}" width="1200" height="675" loading="lazy">
   <div class="card__body">
     <p class="card__meta">
       {{ item.topic | default: item.categories.first }}

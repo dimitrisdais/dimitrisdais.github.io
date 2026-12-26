@@ -4,6 +4,7 @@ excerpt: "Can a much cheaper model be made more capable through better workflow 
 date: 2026-08-24
 header:
   teaser: /assets/projects/cheap-llm-economics/teaser.jpg
+  teaser_alt: "Chart of accuracy against cost: Luna in an agentic workflow reaches 94% at about a fifth of the cost of the larger model Sol"
 topic: "Language Models"
 featured: true
 toc: false

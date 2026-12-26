@@ -4,6 +4,7 @@ excerpt: "Text summarization is no one-size-fits-all. This blog unpacks how diff
 date: 2025-05-28
 header:
   teaser: /assets/projects/summarization-task/teaser.jpg
+  teaser_alt: "Illustration of a robot with glasses reading a book titled How to Summarize Humans"
 topic: "Language Models"
 links:
   - label: "Notebook on GitHub"
@@ -16,7 +17,7 @@ From classic encoder-decoder architectures to large-scale chat-optimized models,
 
 This blog provides a structured overview of summarization models across different scales and design philosophies. It begins with foundational models such as BART, continues with specialized models finetuned for longer contexts, and concludes with general-purpose chat-based models like ChatGPT. Along the way, the discussion highlights key trade-offs, summarizes model behavior, and outlines practical strategies for handling longer input texts.
 
-![AI mastering the art of summarization.](/assets/projects/summarization-task/robot-learning-to-summarize.webp)
+![Illustration of a robot with glasses reading a book titled How to Summarize Humans](/assets/projects/summarization-task/robot-learning-to-summarize.webp)
 
 📘 You can explore the full pipeline here: [Full Notebook: Summarization Task](https://github.com/dimitrisdais/generative-ai-lab/blob/main/notebooks/summarization_task.ipynb)
 

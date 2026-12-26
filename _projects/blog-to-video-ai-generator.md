@@ -4,6 +4,7 @@ excerpt: "Turn a blog post into a narrated video using LLMs, diffusion models, a
 date: 2025-05-22
 header:
   teaser: /assets/projects/blog-to-video-ai-generator/teaser.jpg
+  teaser_alt: "AI-generated illustration of a black and white cat with garbled lettering"
 topic: "Generative AI"
 links:
   - label: "Notebook on GitHub"
@@ -49,7 +50,7 @@ The first step of the pipeline involves producing the **structural outline of th
 
 This task falls under the broader field of **Natural Language Processing (NLP)**. Within NLP, there are multiple task categories such as **text classification**, **translation**, **question answering**, and **summarization**. In this case, the pipeline requires **text generation**, which involves generating free-form text continuations from prompts — making it the most appropriate NLP category for producing creative content like titles and section headers.
 
-![NLP Tasks Overview](/assets/projects/blog-to-video-ai-generator/nl-tasks-overview.webp)
+![Hugging Face list of natural language processing tasks with Text Generation highlighted](/assets/projects/blog-to-video-ai-generator/nl-tasks-overview.webp)
 
 For this purpose, the [`mistralai/Mistral-7B-Instruct-v0.1`](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.1) model was used. Mistral-7B is a publicly available, instruction-tuned language model with 7 billion parameters, designed to follow prompts in a controlled and context-aware manner. According to [its official release](https://mistral.ai/news/announcing-mistral-7b), the model was trained using a high-quality dataset and optimized for instruction-based tasks, making it particularly suitable for use cases such as content planning, summarization, and completion.
 
@@ -76,7 +77,7 @@ In addition to Mistral, Hugging Face hosts a wide range of open text generation 
 A curated list of popular open-access models for text generation can be explored at:  
 🔗 [Text generation models on Hugging Face 🤗](https://huggingface.co/models?pipeline_tag=text-generation&sort=likes) 
 
-![Popular Text Generation Models](/assets/projects/blog-to-video-ai-generator/text-generation-models.webp)
+![Hugging Face list of the most liked text generation models, including DeepSeek-R1, Llama and Mistral](/assets/projects/blog-to-video-ai-generator/text-generation-models.webp)
 
 Choosing the right model depends on several factors — including the **target task**, the **hardware environment**, and the desired trade-off between output quality and inference latency. In this case, Mistral was selected due to its accessibility, fine-tuned prompt handling, and efficiency in resource-constrained setups.
 
@@ -114,7 +115,7 @@ Popular models for this task include:
 These models are available openly on Hugging Face and can be selected based on style preferences, speed, or compute requirements. A curated list of the most popular text-to-image models can be found here:  
 🔗 [Text-to-image models on Hugging Face 🤗](https://huggingface.co/models?pipeline_tag=text-to-image&sort=likes)
 
-![Popular Text-to-Image Models](/assets/projects/blog-to-video-ai-generator/text-to-image-models.webp)
+![Hugging Face list of text-to-image models, including FLUX.1-dev and several Stable Diffusion versions](/assets/projects/blog-to-video-ai-generator/text-to-image-models.webp)
 
 Each model interprets prompts differently, often adding its own visual biases, quirks, or limitations in rendering objects, text, or scenes accurately. Despite these variabilities, the outputs are often surprisingly creative — especially when used for conceptual storytelling or illustrative scenes.
 
@@ -128,7 +129,7 @@ One of the generated blog titles was:
 
 Passing this title through the text-to-image pipeline produced the following visual:
 
-![Generated Cat Image](/assets/projects/blog-to-video-ai-generator/generated-image-cat.webp)
+![AI-generated illustration of a black and white cat with garbled lettering](/assets/projects/blog-to-video-ai-generator/generated-image-cat.webp)
 
 While the result is clearly surreal and the “text” in the image is nonsensical — a known limitation of most diffusion models — the overall composition, palette, and expressiveness capture the quirky tone of the title impressively well.
 

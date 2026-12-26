@@ -4,6 +4,7 @@ excerpt: "Evidence-driven evaluation and autonomous harness optimization for AI 
 date: 2026-12-17
 header:
   teaser: /assets/projects/financial-agent-harness-lab/teaser.jpg
+  teaser_alt: "Harness optimization loop: baseline solver, evaluation, error analysis, synthesis, implementation, experiment and memory"
 topic: "Agentic AI"
 featured: true
 links:

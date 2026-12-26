@@ -4,6 +4,7 @@ excerpt: "What building a banking foundation model entails: dataset checks, pret
 date: 2026-09-07
 header:
   teaser: /assets/projects/banking-foundation-model/teaser.jpg
+  teaser_alt: "Slide on preparing a banking foundation model: check the data are fit for purpose, then pretrain on customer behaviour"
 topic: "AI in Banking"
 featured: true
 toc: false

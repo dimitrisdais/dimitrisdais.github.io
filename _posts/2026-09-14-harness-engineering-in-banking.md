@@ -4,6 +4,7 @@ excerpt: "The harness is the system around the model that determines how it work
 date: 2026-09-14
 header:
   teaser: /assets/stories/harness-engineering-in-banking/teaser.jpg
+  teaser_alt: "Slide showing three parts of a banking harness: context and data, tools and permissions, workflow and orchestration"
 categories: ["AI in Banking"]
 toc: false
 tags:
