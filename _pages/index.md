@@ -1,5 +1,5 @@
 ---
-title: "Dimitris Dais, PhD"
+title: "Dimitris Dais"
 layout: splash
 permalink: /
 ---
@@ -8,7 +8,7 @@ permalink: /
 <img class="intro__photo" src="/assets/images/dimitris-dais.jpg" alt="Dimitris Dais" width="180" height="180">
 <div markdown="1">
 
-# Dimitris Dais, PhD
+# Dimitris Dais
 
 AI Solution Architecture & Engineering \| GenAI & Agentic AI \| PhD, MSc, MEng
 {: .intro__text}
