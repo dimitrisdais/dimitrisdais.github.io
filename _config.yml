@@ -15,9 +15,9 @@ baseurl                  : ""
 repository               : "dimitrisdais/dimitrisdais.github.io"
 copyright                : "Dimitris Dais"
 words_per_minute         : 200
-teaser                   : "/assets/images/default-teaser.jpg"  # listing image when an entry has none
-teaser_alt               : "Portrait of Dimitris Dais with the tagline Artificial, But Not Superficial"
-og_image                 : "/assets/images/default-teaser.jpg"  # sharing image when a page has none
+teaser                   : "/assets/images/sharing-preview.png"  # listing image when an entry has none
+teaser_alt               : "Portrait of Dimitris Dais, PhD, AI Solution Architecture and Engineering, next to code and a search tree with the best path in green"
+og_image                 : "/assets/images/sharing-preview.png"  # sharing image when a page has none
 enable_copy_code_button  : true
 
 # Search (built in, runs in the browser)
